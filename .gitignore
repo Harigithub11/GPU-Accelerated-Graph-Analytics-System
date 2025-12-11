@@ -1,0 +1,29 @@
+# Build artifacts
+*.exe
+*.obj
+*.o
+*.lib
+*.exp
+*.pdb
+*.ilk
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.sln
+*.vcxproj
+*.vcxproj.filters
+
+# Temporary files
+*.tmp
+*.log
+nul
+
+# Large result files (optional - keep smaller results)
+# results/*.txt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
